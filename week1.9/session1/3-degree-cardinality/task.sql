@@ -11,4 +11,5 @@
 .schema customers
 
 -- And to see a count of the total number of tuples
-SELECT COUNT(*) as Cardinality FROM customers; 
+-- SELECT COUNT(*) as Cardinality FROM customers; 
+SELECT name FROM restaurants WHERE postcode LIKE 'LS6%'

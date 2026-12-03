@@ -21,7 +21,7 @@ The `httpx.get(url)` method returns a `response` object that we can interrogate
 # Compare to command-line httpx
 
 What is the difference?
-
+# It is not formatted nicely
 # Extension
 
 `httpx.get()` may not succeed

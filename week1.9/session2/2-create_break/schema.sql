@@ -1,4 +1,4 @@
-PRAGMA foreign_keys = ON;
+PRAGMA foreign_keys = ON; -- SQLite only checks foreign keys if you switch it on
 
 CREATE TABLE customers (
     customer_id  INTEGER PRIMARY KEY,
@@ -12,7 +12,7 @@ CREATE TABLE customers (
 );
 
 CREATE TABLE restaurants (
-    restaurant_id  INTEGER PRIMARY KEY,
+    customer_id  INTEGER PRIMARY KEY,
     name           TEXT NOT NULL,
     cuisine        TEXT,
     postcode       TEXT,
